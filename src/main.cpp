@@ -1,30 +1,21 @@
 #include <Arduino.h>
-#include "StorageManager.h"
+#include "AudioPlayer.h"
 
-StorageManager storage;
+AudioPlayer audio;
 
 void setup()
 {
   Serial.begin(115200);
+
+  Serial.println("\n============================");
+  Serial.println(" CHRISTMAS EXPRESS");
+  Serial.println(" I2S Audio Diagnostics");
+  Serial.println("============================");
+
+  audio.begin();
 }
 
 void loop()
 {
-  // Ejecutar la prueba una sola vez tras cinco segundos.
-  static bool tested = false;
-
-  if (!tested && millis() >= 5000)
-  {
-    tested = true;
-
-    Serial.println("\n============================");
-    Serial.println(" CHRISTMAS EXPRESS");
-    Serial.println(" MicroSD Diagnostics");
-    Serial.println("============================");
-
-    if (storage.begin())
-    {
-      storage.readFile("/test.txt");
-    }
-  }
+  audio.update();
 }
