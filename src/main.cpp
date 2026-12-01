@@ -1,53 +1,7 @@
 #include <Arduino.h>
+#include "StorageManager.h"
 
-/**
- * Christmas Express - Smart Railway Station
- *
- * Hardware diagnostic test.
- */
-
-void printHardwareInfo()
-{
-  Serial.println("\n================================");
-  Serial.println(" CHRISTMAS EXPRESS");
-  Serial.println(" Hardware Diagnostics");
-  Serial.println("================================");
-
-  // Información del procesador
-  Serial.printf("Chip: %s\n", ESP.getChipModel());
-  Serial.printf("Revision: %u\n", ESP.getChipRevision());
-  Serial.printf("CPU cores: %u\n", ESP.getChipCores());
-  Serial.printf("CPU frequency: %u MHz\n", ESP.getCpuFreqMHz());
-
-  // Memoria Flash
-  Serial.printf("Flash: %.2f MB\n",
-                ESP.getFlashChipSize() / 1048576.0);
-
-  // Memoria RAM interna
-  Serial.printf("Heap total: %.2f KB\n",
-                ESP.getHeapSize() / 1024.0);
-
-  Serial.printf("Heap free: %.2f KB\n",
-                ESP.getFreeHeap() / 1024.0);
-
-  // Memoria PSRAM
-  if (psramFound())
-  {
-    Serial.println("PSRAM status: OK");
-
-    Serial.printf("PSRAM total: %.2f MB\n",
-                  ESP.getPsramSize() / 1048576.0);
-
-    Serial.printf("PSRAM free: %.2f MB\n",
-                  ESP.getFreePsram() / 1048576.0);
-  }
-  else
-  {
-    Serial.println("ERROR: PSRAM not detected");
-  }
-
-  Serial.println("================================");
-}
+StorageManager storage;
 
 void setup()
 {
@@ -56,13 +10,21 @@ void setup()
 
 void loop()
 {
-  // Mostrar el diagnóstico cada cinco segundos
-  // sin bloquear la ejecución del programa.
-  static unsigned long lastReport = 0;
+  // Ejecutar la prueba una sola vez tras cinco segundos.
+  static bool tested = false;
 
-  if (millis() - lastReport >= 5000)
+  if (!tested && millis() >= 5000)
   {
-    lastReport = millis();
-    printHardwareInfo();
+    tested = true;
+
+    Serial.println("\n============================");
+    Serial.println(" CHRISTMAS EXPRESS");
+    Serial.println(" MicroSD Diagnostics");
+    Serial.println("============================");
+
+    if (storage.begin())
+    {
+      storage.readFile("/test.txt");
+    }
   }
 }
