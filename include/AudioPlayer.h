@@ -2,18 +2,26 @@
 
 #include <Arduino.h>
 #include <ESP_I2S.h>
+#include "WavDecoder.h"
 
-/**
- * Gestiona la salida digital de audio mediante I2S.
- */
 class AudioPlayer
 {
+
 public:
     bool begin();
+    bool play(const char *path);
+    void stop();
     void update();
+    bool isPlaying() const;
+
+    // Control de volumen
+    void setVolume(uint8_t volume);
+    uint8_t getVolume() const;
+
+    // Configuración de fundidos
+    void setFade(uint32_t fadeInMs, uint32_t fadeOutMs);
 
 private:
-    // Pines del amplificador MAX98357A
     static constexpr int PIN_BCLK = 15;
     static constexpr int PIN_LRC = 16;
     static constexpr int PIN_DOUT = 17;
@@ -22,11 +30,21 @@ private:
     static constexpr size_t BUFFER_SIZE = 256;
 
     I2SClass i2s;
+    WavDecoder decoder;
 
-    int16_t buffer[BUFFER_SIZE * 2];
+    int16_t monoBuffer[BUFFER_SIZE];
+    int16_t stereoBuffer[BUFFER_SIZE * 2];
 
     bool initialized = false;
-    float phase = 0.0f;
+    bool playing = false;
 
-    uint32_t startTime = 0;
+    uint8_t volume = 25;
+
+    uint32_t fadeInSamples = 0;
+    uint32_t fadeOutSamples = 0;
+
+    uint32_t totalSamples = 0;
+    uint32_t samplesPlayed = 0;
+
+    float calculateGain(uint32_t position) const;
 };
