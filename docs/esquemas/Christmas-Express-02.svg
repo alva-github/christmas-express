@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120"><title>Christmas Express · Esquema de señales</title>
+<rect x="0" y="0" width="1600" height="1120" rx="0" fill="#f3f6f7" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1600" height="136" rx="0" fill="#102f40" stroke="none" stroke-width="2"/>
+<text x="68" y="62" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" text-anchor="start" fill="#ffffff">Christmas Express</text>
+<text x="70" y="103" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#c7e4ea">Alimentación, iluminación y salida de audio</text>
+<text x="1530" y="58" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="end" fill="#ffffff">CE–02    /    REV. A</text>
+<text x="1530" y="101" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#ffcc90">BORRADOR PARA REVISIÓN</text>
+<rect x="60" y="175" width="770" height="405" rx="10" fill="#ffffff" stroke="#a53529" stroke-width="2"/>
+<text x="84" y="217" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#a53529">Iluminación controlada por el ESP32-S3</text>
+<path d="M60 238 L830 238" stroke="#a53529" stroke-width="2" stroke-dasharray="none"/>
+<rect x="60" y="606" width="770" height="303" rx="10" fill="#ffffff" stroke="#995711" stroke-width="2"/>
+<text x="84" y="648" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#995711">Farolas SMD fijas  ·  valores por verificar</text>
+<path d="M60 669 L830 669" stroke="#995711" stroke-width="2" stroke-dasharray="none"/>
+<text x="90" y="310" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#a53529">GPIO 4</text>
+<path d="M195 303 L601 303" stroke="#a53529" stroke-width="3" stroke-dasharray="none"/>
+<rect x="261" y="291" width="94" height="24" rx="0" fill="#ffffff" stroke="#a53529" stroke-width="2"/>
+<text x="308" y="278" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#a53529">R1   270 Ω</text>
+<path d="M450 287 l30 16 -30 16 Z" fill="#a53529"/>
+<path d="M480 286 L480 320" stroke="#a53529" stroke-width="3" stroke-dasharray="none"/>
+<path d="M462 283 L476 269" stroke="#a53529" stroke-width="2" stroke-dasharray="none"/>
+<path d="M476 269 l-9 2 7 7 Z" fill="#a53529"/>
+<path d="M478 283 L492 269" stroke="#a53529" stroke-width="2" stroke-dasharray="none"/>
+<path d="M492 269 l-9 2 7 7 Z" fill="#a53529"/>
+<text x="464" y="338" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#455f6d">D1</text>
+<text x="630" y="310" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#102f40">Farola</text>
+<circle cx="601" cy="303" r="5" fill="#a53529"/>
+<text x="90" y="398" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#a53529">GPIO 5</text>
+<path d="M195 391 L601 391" stroke="#a53529" stroke-width="3" stroke-dasharray="none"/>
+<rect x="261" y="379" width="94" height="24" rx="0" fill="#ffffff" stroke="#a53529" stroke-width="2"/>
+<text x="308" y="366" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#a53529">R2   220 Ω</text>
+<path d="M450 375 l30 16 -30 16 Z" fill="#a53529"/>
+<path d="M480 374 L480 408" stroke="#a53529" stroke-width="3" stroke-dasharray="none"/>
+<path d="M462 371 L476 357" stroke="#a53529" stroke-width="2" stroke-dasharray="none"/>
+<path d="M476 357 l-9 2 7 7 Z" fill="#a53529"/>
+<path d="M478 371 L492 357" stroke="#a53529" stroke-width="2" stroke-dasharray="none"/>
+<path d="M492 357 l-9 2 7 7 Z" fill="#a53529"/>
+<text x="464" y="426" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#455f6d">D2</text>
+<text x="630" y="398" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#102f40">Chimenea</text>
+<circle cx="601" cy="391" r="5" fill="#a53529"/>
+<text x="90" y="486" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#a53529">GPIO 6</text>
+<path d="M195 479 L601 479" stroke="#a53529" stroke-width="3" stroke-dasharray="none"/>
+<rect x="261" y="467" width="94" height="24" rx="0" fill="#ffffff" stroke="#a53529" stroke-width="2"/>
+<text x="308" y="454" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#a53529">R3   150 Ω *</text>
+<path d="M450 463 l30 16 -30 16 Z" fill="#a53529"/>
+<path d="M480 462 L480 496" stroke="#a53529" stroke-width="3" stroke-dasharray="none"/>
+<path d="M462 459 L476 445" stroke="#a53529" stroke-width="2" stroke-dasharray="none"/>
+<path d="M476 445 l-9 2 7 7 Z" fill="#a53529"/>
+<path d="M478 459 L492 445" stroke="#a53529" stroke-width="2" stroke-dasharray="none"/>
+<path d="M492 445 l-9 2 7 7 Z" fill="#a53529"/>
+<text x="464" y="514" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#455f6d">D3</text>
+<text x="630" y="486" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#102f40">Faro</text>
+<circle cx="601" cy="479" r="5" fill="#a53529"/>
+<path d="M601 303 L601 506" stroke="#a53529" stroke-width="3" stroke-dasharray="none"/>
+<path d="M601 506 L601 528" stroke="#102f40" stroke-width="3" stroke-dasharray="none"/>
+<path d="M585 528 L617 528" stroke="#102f40" stroke-width="3" stroke-dasharray="none"/>
+<path d="M590 535 L612 535" stroke="#102f40" stroke-width="3" stroke-dasharray="none"/>
+<path d="M595 542 L607 542" stroke="#102f40" stroke-width="3" stroke-dasharray="none"/>
+<text x="628" y="540" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#455f6d">GND</text>
+<text x="88" y="550" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#455f6d">* Valor propuesto para el faro. Revisar R1–R3.</text>
+<text x="90" y="737" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#995711">3V3</text>
+<path d="M195 730 L601 730" stroke="#995711" stroke-width="3" stroke-dasharray="none"/>
+<rect x="261" y="718" width="94" height="24" rx="0" fill="#ffffff" stroke="#995711" stroke-width="2"/>
+<text x="308" y="705" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#995711">R4   47 Ω</text>
+<path d="M450 714 l30 16 -30 16 Z" fill="#995711"/>
+<path d="M480 713 L480 747" stroke="#995711" stroke-width="3" stroke-dasharray="none"/>
+<path d="M462 710 L476 696" stroke="#995711" stroke-width="2" stroke-dasharray="none"/>
+<path d="M476 696 l-9 2 7 7 Z" fill="#995711"/>
+<path d="M478 710 L492 696" stroke="#995711" stroke-width="2" stroke-dasharray="none"/>
+<path d="M492 696 l-9 2 7 7 Z" fill="#995711"/>
+<text x="464" y="765" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#455f6d">D4</text>
+<text x="630" y="737" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#102f40">Farola 1</text>
+<circle cx="601" cy="730" r="5" fill="#995711"/>
+<text x="90" y="823" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#995711">3V3</text>
+<path d="M195 816 L601 816" stroke="#995711" stroke-width="3" stroke-dasharray="none"/>
+<rect x="261" y="804" width="94" height="24" rx="0" fill="#ffffff" stroke="#995711" stroke-width="2"/>
+<text x="308" y="791" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#995711">R5   47 Ω</text>
+<path d="M450 800 l30 16 -30 16 Z" fill="#995711"/>
+<path d="M480 799 L480 833" stroke="#995711" stroke-width="3" stroke-dasharray="none"/>
+<path d="M462 796 L476 782" stroke="#995711" stroke-width="2" stroke-dasharray="none"/>
+<path d="M476 782 l-9 2 7 7 Z" fill="#995711"/>
+<path d="M478 796 L492 782" stroke="#995711" stroke-width="2" stroke-dasharray="none"/>
+<path d="M492 782 l-9 2 7 7 Z" fill="#995711"/>
+<text x="464" y="851" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#455f6d">D5</text>
+<text x="630" y="823" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#102f40">Farola 2</text>
+<circle cx="601" cy="816" r="5" fill="#995711"/>
+<path d="M601 730 L601 846" stroke="#995711" stroke-width="3" stroke-dasharray="none"/>
+<path d="M601 846 L601 868" stroke="#102f40" stroke-width="3" stroke-dasharray="none"/>
+<path d="M585 868 L617 868" stroke="#102f40" stroke-width="3" stroke-dasharray="none"/>
+<path d="M590 875 L612 875" stroke="#102f40" stroke-width="3" stroke-dasharray="none"/>
+<path d="M595 882 L607 882" stroke="#102f40" stroke-width="3" stroke-dasharray="none"/>
+<text x="628" y="880" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#455f6d">GND</text>
+<text x="88" y="881" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#455f6d">Una resistencia por rama. Validar la corriente.</text>
+<rect x="862" y="175" width="678" height="350" rx="10" fill="#ffffff" stroke="#00725f" stroke-width="2"/>
+<text x="886" y="217" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#00725f">Distribución de alimentación</text>
+<path d="M862 238 L1540 238" stroke="#00725f" stroke-width="2" stroke-dasharray="none"/>
+<text x="887" y="285" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#00725f">5 V</text>
+<path d="M1058 278 L1096 278" stroke="#00725f" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="1096" cy="278" r="5" fill="#00725f"/>
+<text x="1112" y="285" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102f40">Entrada de la placa y VIN del MAX98357A</text>
+<text x="887" y="350" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#00725f">3V3 de la placa</text>
+<path d="M1058 343 L1096 343" stroke="#00725f" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="1096" cy="343" r="5" fill="#00725f"/>
+<text x="1112" y="350" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102f40">VCC del lector microSD y del DS3231M</text>
+<text x="887" y="415" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#00725f">GND común</text>
+<path d="M1058 408 L1096 408" stroke="#00725f" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="1096" cy="408" r="5" fill="#00725f"/>
+<text x="1112" y="415" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102f40">Placa, módulos, luces y pulsador</text>
+<text x="887" y="466" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#455f6d">Fuente de 5 V prevista. Verificar el punto de entrada en la</text>
+<text x="887" y="493" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#455f6d">placa de expansión y la alimentación real del amplificador.</text>
+<rect x="862" y="550" width="678" height="359" rx="10" fill="#ffffff" stroke="#733f99" stroke-width="2"/>
+<text x="886" y="592" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#733f99">Audio mono  ·  MAX98357A</text>
+<path d="M862 613 L1540 613" stroke="#733f99" stroke-width="2" stroke-dasharray="none"/>
+<rect x="892" y="647" width="270" height="156" rx="10" fill="#f7f4fb" stroke="#733f99" stroke-width="2"/>
+<text x="915" y="688" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#733f99">U2</text>
+<text x="1138" y="694" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#102f40">SPK+</text>
+<text x="1138" y="775" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#102f40">SPK−</text>
+<text x="915" y="733" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#455f6d">GAIN libre</text>
+<text x="915" y="772" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#455f6d">SD *</text>
+<path d="M1162 687 L1325 687" stroke="#733f99" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="1162" cy="687" r="5" fill="#733f99"/>
+<path d="M1162 768 L1325 768" stroke="#733f99" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="1162" cy="768" r="5" fill="#733f99"/>
+<path d="M1325 687 L1325 768" stroke="#733f99" stroke-width="3" stroke-dasharray="none"/>
+<rect x="1312" y="704" width="26" height="47" rx="0" fill="#ffffff" stroke="#733f99" stroke-width="2"/>
+<path d="M1338 704 L1381 672 V783 L1338 751 Z" fill="#efe9f9" stroke="#733f99" stroke-width="3"/>
+<text x="1448" y="721" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#102f40">Altavoz</text>
+<text x="1448" y="750" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6d">4 Ω / 3 W *</text>
+<text x="889" y="841" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#102f40">Ambos bornes del altavoz van al amplificador, sin unión a GND.</text>
+<text x="889" y="878" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#455f6d">* Revisar el altavoz y si SD está libre o unido a 3V3.</text>
+<rect x="60" y="940" width="1480" height="125" rx="10" fill="#fff5e7" stroke="#e7cda5" stroke-width="2"/>
+<text x="86" y="980" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#995711">Cómo leer esta hoja</text>
+<text x="86" y="1017" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#102f40">Verificar los valores instalados. Las guirnaldas de microLED quedan fuera de esta revisión hasta confirmar su cableado.</text>
+<text x="86" y="1046" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#455f6d">Las dos farolas adicionales representan una opción independiente de la farola de GPIO 4. Consulta CE–01 para las señales digitales.</text>
+</svg>

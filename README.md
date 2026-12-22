@@ -4,7 +4,7 @@ Maqueta de tren navideño con efectos de luces y sonido.
 
 Firmware para una locomotora navideña con **ESP32-S3**. Reproduce sonidos de tren, música y avisos desde una microSD, controla tres luces y permite iniciar un concurso musical o una ronda de chistes con un solo pulsador.
 
-[Primer arranque](#primer-arranque) · [Pulsador](#pulsador) · [Audio](#audio-en-la-microsd) · [Horarios](#horarios-y-prioridades) · [Arquitectura](#arquitectura) · [Diagnóstico](#diagnóstico)
+[Primer arranque](#primer-arranque) · [Esquemas](#esquemas-del-circuito) · [Pulsador](#pulsador) · [Audio](#audio-en-la-microsd) · [Horarios](#horarios-y-prioridades) · [Arquitectura](#arquitectura) · [Diagnóstico](#diagnóstico)
 
 ## Primer arranque
 
@@ -39,6 +39,22 @@ El primer comando compila, el segundo graba la placa y el tercero abre el monito
 | Reloj DS3231 | 8, 9 | SDA, SCL |
 | microSD por SPI | 10, 11, 12, 13 | CS, MOSI, SCK, MISO |
 | Amplificador I²S | 15, 16, 17 | BCLK, LRC, DOUT del ESP32 hacia DIN del amplificador |
+
+## Esquemas del circuito
+
+### CE–01 · Conexiones del ESP32-S3
+
+![Señales entre el ESP32-S3, las luces, el pulsador, el MAX98357A, la microSD y el DS3231M](docs/esquemas/Christmas-Express.png)
+
+[Ver PNG a tamaño completo](docs/esquemas/Christmas-Express.png) · [Abrir SVG editable](docs/esquemas/Christmas-Express.svg)
+
+### CE–02 · Alimentación, iluminación y audio
+
+![Alimentación de los módulos, resistencias de los LED y conexión del altavoz](docs/esquemas/Christmas-Express-02.png)
+
+[Ver PNG a tamaño completo](docs/esquemas/Christmas-Express-02.png) · [Abrir SVG editable](docs/esquemas/Christmas-Express-02.svg)
+
+La revisión A señala los valores y conexiones pendientes de verificar en la maqueta. Las guirnaldas de microLED quedan fuera de esta revisión.
 
 ## Pulsador
 

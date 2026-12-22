@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120"><title>Christmas Express · Esquema de señales</title>
+<rect x="0" y="0" width="1600" height="1120" rx="0" fill="#f3f6f7" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1600" height="136" rx="0" fill="#102f40" stroke="none" stroke-width="2"/>
+<text x="68" y="62" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" text-anchor="start" fill="#ffffff">Christmas Express</text>
+<text x="70" y="103" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#c7e4ea">Esquema de señales  /  ESP32-S3-DevKitC-1</text>
+<text x="1530" y="58" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="end" fill="#ffffff">CE–01    /    REV. A</text>
+<text x="1530" y="101" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#ffcc90">BORRADOR PARA REVISIÓN</text>
+<rect x="620" y="179" width="360" height="642" rx="10" fill="#102f40" stroke="none" stroke-width="2"/>
+<text x="800" y="224" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#ffffff">U1   ·   ESP32-S3</text>
+<text x="800" y="257" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#b7d6de">DevKitC-1</text>
+<path d="M650 278 L950 278" stroke="#55727f" stroke-width="2" stroke-dasharray="none"/>
+<rect x="70" y="208" width="350" height="265" rx="10" fill="#ffffff" stroke="#a53529" stroke-width="2"/>
+<text x="92" y="247" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#a53529">Iluminación</text>
+<text x="398" y="247" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="end" fill="#a53529">J1</text>
+<path d="M71 267 L419 267" stroke="#a53529" stroke-width="2" stroke-dasharray="none"/>
+<rect x="70" y="530" width="350" height="291" rx="10" fill="#ffffff" stroke="#733f99" stroke-width="2"/>
+<text x="92" y="569" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#733f99">MAX98357A</text>
+<text x="398" y="569" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="end" fill="#733f99">U2</text>
+<path d="M71 589 L419 589" stroke="#733f99" stroke-width="2" stroke-dasharray="none"/>
+<rect x="1180" y="208" width="350" height="320" rx="10" fill="#ffffff" stroke="#225eb0" stroke-width="2"/>
+<text x="1202" y="247" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#225eb0">Lector microSD</text>
+<text x="1508" y="247" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="end" fill="#225eb0">U3</text>
+<path d="M1181 267 L1529 267" stroke="#225eb0" stroke-width="2" stroke-dasharray="none"/>
+<rect x="1180" y="585" width="350" height="236" rx="10" fill="#ffffff" stroke="#00725f" stroke-width="2"/>
+<text x="1202" y="624" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#00725f">Reloj DS3231M</text>
+<text x="1508" y="624" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="end" fill="#00725f">U4</text>
+<path d="M1181 644 L1529 644" stroke="#00725f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M420 311 L620 311" stroke="#a53529" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="420" cy="311" r="6" fill="#a53529"/>
+<circle cx="620" cy="311" r="6" fill="#a53529"/>
+<path d="M455 311 l14 -8 v16 Z" fill="#a53529"/>
+<text x="520" y="299" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#a53529">PWM</text>
+<text x="649" y="318" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#ffffff">GPIO 4</text>
+<text x="395" y="318" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#102f40">Farola</text>
+<text x="92" y="318" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#455f6d">Brillo fijo</text>
+<path d="M420 365 L620 365" stroke="#a53529" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="420" cy="365" r="6" fill="#a53529"/>
+<circle cx="620" cy="365" r="6" fill="#a53529"/>
+<path d="M455 365 l14 -8 v16 Z" fill="#a53529"/>
+<text x="520" y="353" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#a53529">PWM</text>
+<text x="649" y="372" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#ffffff">GPIO 5</text>
+<text x="395" y="372" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#102f40">Chimenea</text>
+<text x="92" y="372" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#455f6d">Parpadeo</text>
+<path d="M420 419 L620 419" stroke="#a53529" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="420" cy="419" r="6" fill="#a53529"/>
+<circle cx="620" cy="419" r="6" fill="#a53529"/>
+<path d="M455 419 l14 -8 v16 Z" fill="#a53529"/>
+<text x="520" y="407" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#a53529">Digital</text>
+<text x="649" y="426" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#ffffff">GPIO 6</text>
+<text x="395" y="426" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#102f40">Faro</text>
+<text x="92" y="426" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#455f6d">Nivel alto</text>
+<path d="M420 633 L620 633" stroke="#733f99" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="420" cy="633" r="6" fill="#733f99"/>
+<circle cx="620" cy="633" r="6" fill="#733f99"/>
+<path d="M455 633 l14 -8 v16 Z" fill="#733f99"/>
+<text x="520" y="621" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#733f99">I²S</text>
+<text x="649" y="640" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#ffffff">GPIO 15</text>
+<text x="395" y="640" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#102f40">BCLK</text>
+<text x="92" y="640" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#455f6d">Reloj de bits</text>
+<path d="M420 687 L620 687" stroke="#733f99" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="420" cy="687" r="6" fill="#733f99"/>
+<circle cx="620" cy="687" r="6" fill="#733f99"/>
+<path d="M455 687 l14 -8 v16 Z" fill="#733f99"/>
+<text x="520" y="675" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#733f99">I²S</text>
+<text x="649" y="694" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#ffffff">GPIO 16</text>
+<text x="395" y="694" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#102f40">LRC / WS</text>
+<text x="92" y="694" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#455f6d">Canal</text>
+<path d="M420 741 L620 741" stroke="#733f99" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="420" cy="741" r="6" fill="#733f99"/>
+<circle cx="620" cy="741" r="6" fill="#733f99"/>
+<path d="M455 741 l14 -8 v16 Z" fill="#733f99"/>
+<text x="520" y="729" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#733f99">DOUT</text>
+<text x="649" y="748" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#ffffff">GPIO 17</text>
+<text x="395" y="748" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#102f40">DIN</text>
+<text x="92" y="748" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#455f6d">Datos de audio</text>
+<text x="92" y="795" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#733f99">Mono  ·  44,1 kHz  ·  16 bits</text>
+<path d="M980 311 L1180 311" stroke="#225eb0" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="980" cy="311" r="6" fill="#225eb0"/>
+<circle cx="1180" cy="311" r="6" fill="#225eb0"/>
+<path d="M1145 311 l-14 -8 v16 Z" fill="#225eb0"/>
+<text x="1080" y="299" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#225eb0">SPI</text>
+<text x="951" y="318" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="end" fill="#ffffff">GPIO 10</text>
+<text x="1203" y="318" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#102f40">CS</text>
+<text x="1508" y="318" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#455f6d">Selección</text>
+<path d="M980 365 L1180 365" stroke="#225eb0" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="980" cy="365" r="6" fill="#225eb0"/>
+<circle cx="1180" cy="365" r="6" fill="#225eb0"/>
+<path d="M1145 365 l-14 -8 v16 Z" fill="#225eb0"/>
+<text x="1080" y="353" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#225eb0">SPI</text>
+<text x="951" y="372" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="end" fill="#ffffff">GPIO 11</text>
+<text x="1203" y="372" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#102f40">MOSI / DI</text>
+<text x="1508" y="372" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#455f6d">Datos al lector</text>
+<path d="M980 419 L1180 419" stroke="#225eb0" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="980" cy="419" r="6" fill="#225eb0"/>
+<circle cx="1180" cy="419" r="6" fill="#225eb0"/>
+<path d="M1145 419 l-14 -8 v16 Z" fill="#225eb0"/>
+<text x="1080" y="407" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#225eb0">SPI</text>
+<text x="951" y="426" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="end" fill="#ffffff">GPIO 12</text>
+<text x="1203" y="426" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#102f40">SCK</text>
+<text x="1508" y="426" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#455f6d">Reloj</text>
+<path d="M980 473 L1180 473" stroke="#225eb0" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="980" cy="473" r="6" fill="#225eb0"/>
+<circle cx="1180" cy="473" r="6" fill="#225eb0"/>
+<path d="M1015 473 l14 -8 v16 Z" fill="#225eb0"/>
+<text x="1080" y="461" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#225eb0">SPI</text>
+<text x="951" y="480" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="end" fill="#ffffff">GPIO 13</text>
+<text x="1203" y="480" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#102f40">MISO / DO</text>
+<text x="1508" y="480" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#455f6d">Datos al ESP</text>
+<path d="M980 688 L1180 688" stroke="#00725f" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="980" cy="688" r="6" fill="#00725f"/>
+<circle cx="1180" cy="688" r="6" fill="#00725f"/>
+<path d="M1015 688 l14 -8 v16 Z" fill="#00725f"/>
+<path d="M1145 688 l-14 -8 v16 Z" fill="#00725f"/>
+<text x="1080" y="676" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00725f">I²C</text>
+<text x="951" y="695" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="end" fill="#ffffff">GPIO 8</text>
+<text x="1203" y="695" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#102f40">SDA</text>
+<text x="1508" y="695" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="end" fill="#455f6d">Datos</text>
+<path d="M980 742 L1180 742" stroke="#00725f" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="980" cy="742" r="6" fill="#00725f"/>
+<circle cx="1180" cy="742" r="6" fill="#00725f"/>
+<path d="M1145 742 l-14 -8 v16 Z" fill="#00725f"/>
+<text x="1080" y="730" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00725f">I²C</text>
+<text x="951" y="749" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="end" fill="#ffffff">GPIO 9</text>
+<text x="1203" y="749" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#102f40">SCL</text>
+<text x="1508" y="749" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="end" fill="#455f6d">Reloj</text>
+<text x="1203" y="795" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#00725f">Hora local  ·  lectura cada 1 s</text>
+<path d="M650 502 L950 502" stroke="#55727f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M650 582 L950 582" stroke="#55727f" stroke-width="2" stroke-dasharray="none"/>
+<text x="800" y="535" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#ffffff">PWM   5 kHz   /   8 bits</text>
+<text x="800" y="562" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#c7e4ea">SPI   4 MHz</text>
+<text x="705" y="802" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">GPIO 7</text>
+<text x="895" y="802" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">GND</text>
+<circle cx="705" cy="821" r="5" fill="#102f40"/>
+<path d="M705 821 L705 898" stroke="#102f40" stroke-width="3" stroke-dasharray="none"/>
+<path d="M705 898 L813 898" stroke="#102f40" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="813" cy="898" r="5" fill="#102f40"/>
+<path d="M813 898 L868 869" stroke="#102f40" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="895" cy="898" r="5" fill="#102f40"/>
+<path d="M895 821 L895 898" stroke="#102f40" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="895" cy="821" r="5" fill="#102f40"/>
+<path d="M895 898 L895 920" stroke="#102f40" stroke-width="3" stroke-dasharray="none"/>
+<path d="M879 920 L911 920" stroke="#102f40" stroke-width="3" stroke-dasharray="none"/>
+<path d="M884 927 L906 927" stroke="#102f40" stroke-width="3" stroke-dasharray="none"/>
+<path d="M889 934 L901 934" stroke="#102f40" stroke-width="3" stroke-dasharray="none"/>
+<text x="922" y="932" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#455f6d">GND</text>
+<text x="844" y="858" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#455f6d">SW1</text>
+<text x="665" y="881" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="end" fill="#102f40">Pulsador normalmente abierto</text>
+<text x="665" y="912" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#455f6d">INPUT_PULLUP  ·  activo a nivel bajo</text>
+<text x="1030" y="882" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#102f40">Masa común</text>
+<text x="1030" y="912" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#455f6d">ESP32, lector, reloj y amplificador</text>
+<rect x="70" y="969" width="1460" height="112" rx="10" fill="#fff5e7" stroke="#e7cda5" stroke-width="2"/>
+<text x="94" y="1005" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#995711">Lectura del plano  ·  ver también CE–02</text>
+<text x="94" y="1037" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#102f40">La hoja CE–02 detalla la alimentación, las resistencias de los LED y la salida de audio. Los puntos con asterisco requieren revisión.</text>
+<text x="94" y="1065" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#455f6d">Las flechas indican el sentido de las señales. La posición de los GPIO es funcional y no reproduce el orden físico de la placa.</text>
+</svg>
