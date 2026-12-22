@@ -4,6 +4,8 @@ Maqueta de tren navideño con efectos de luces y sonido.
 
 Firmware para una locomotora navideña con **ESP32-S3**. Reproduce sonidos de tren, música y avisos desde una microSD, controla tres luces y permite iniciar un concurso musical o una ronda de chistes con un solo pulsador.
 
+![Maqueta de Christmas Express con la locomotora bajo el reloj y el andén iluminado frente a la taquilla](docs/imagenes/christmas-express.jpeg)
+
 [Primer arranque](#primer-arranque) · [Esquemas](#esquemas-del-circuito) · [Pulsador](#pulsador) · [Audio](#audio-en-la-microsd) · [Horarios](#horarios-y-prioridades) · [Arquitectura](#arquitectura) · [Diagnóstico](#diagnóstico)
 
 ## Primer arranque
