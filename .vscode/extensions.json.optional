@@ -6,6 +6,7 @@
     ],
     "unwantedRecommendations": [
         "ms-vscode.cpptools-extension-pack",
-        "pioarduino.pioarduino-ide"
+        "pioarduino.pioarduino-ide",
+        "platformio.platformio-ide"
     ]
 }
